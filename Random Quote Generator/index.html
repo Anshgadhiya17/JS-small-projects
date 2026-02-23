@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quote Generator</title>
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, Helvetica, sans-serif;
+      }
+
+      body {
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: linear-gradient(135deg, #667eea, #764ba2);
+      }
+
+      #first {
+        background: white;
+        padding: 40px 50px;
+        border-radius: 12px;
+        text-align: center;
+        width: 420px;
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+      }
+
+      #first h1 {
+        font-size: 24px;
+        margin-bottom: 25px;
+        color: #333;
+      }
+
+      #btn {
+        padding: 12px 25px;
+        border: none;
+        background: #667eea;
+        color: white;
+        font-size: 16px;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: 0.3s;
+      }
+
+      #btn:hover {
+        background: #5a67d8;
+        transform: scale(1.05);
+      }
+    </style>
+  </head>
+  <body>
+    <div id="first">
+      <h1 id="quote">Honesty is best policy</h1>
+      <button>Generate</button>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
