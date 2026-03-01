@@ -1,0 +1,74 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Quiz App</title>
+
+    <style>
+      body {
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-family: Arial;
+        background: #667eea;
+      }
+
+      .quiz {
+        background: white;
+        padding: 30px;
+        border-radius: 10px;
+        width: 350px;
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+      }
+
+      h2 {
+        margin-bottom: 20px;
+      }
+
+      .option {
+        display: block;
+        margin: 8px 0;
+        padding: 8px;
+        cursor: pointer;
+      }
+
+      button {
+        margin-top: 15px;
+        padding: 10px 20px;
+        border: none;
+        background: #667eea;
+        color: white;
+        cursor: pointer;
+        border-radius: 6px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="quiz">
+      <h2 id="question">Question</h2>
+
+      <label class="option">
+        <input type="radio" name="answer" value="0" /> <span id="a"></span>
+      </label>
+
+      <label class="option">
+        <input type="radio" name="answer" value="1" /> <span id="b"></span>
+      </label>
+
+      <label class="option">
+        <input type="radio" name="answer" value="2" /> <span id="c"></span>
+      </label>
+
+      <label class="option">
+        <input type="radio" name="answer" value="3" /> <span id="d"></span>
+      </label>
+
+      <button id="next">Next</button>
+
+      <h3 id="score"></h3>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

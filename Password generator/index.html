@@ -1,0 +1,64 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Password Generator</title>
+
+    <style>
+      body {
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-family: Arial;
+        background: #6a11cb;
+      }
+
+      .card {
+        background: white;
+        padding: 30px;
+        border-radius: 10px;
+        width: 320px;
+        text-align: center;
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+      }
+
+      input {
+        width: 60px;
+        padding: 6px;
+        margin: 10px;
+      }
+
+      button {
+        padding: 10px 18px;
+        border: none;
+        background: #6a11cb;
+        color: white;
+        border-radius: 6px;
+        cursor: pointer;
+      }
+
+      #result {
+        margin-top: 15px;
+        font-weight: bold;
+        word-break: break-all;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="card">
+      <h2>Password Generator</h2>
+
+      <label>Password Length</label>
+      <br />
+      <input id="length" type="number" value="8" min="4" max="30" />
+      <br />
+
+      <button id="generate">Generate</button>
+
+      <p id="result"></p>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,41 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Todo</title>
+    <style>
+      body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        font-family: Arial;
+        background: #f1f2f6;
+      }
+
+      .app {
+        background: white;
+        padding: 30px;
+        border-radius: 10px;
+        width: 300px;
+      }
+
+      li {
+        margin: 5px 0;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="app">
+      <h2>Todo List</h2>
+
+      <input id="task" />
+      <button id="add">Add</button>
+
+      <ul id="list"></ul>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
